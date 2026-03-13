@@ -4,7 +4,7 @@
     'showActions' => false,
 ])
 
-<div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+<div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
     <div class="overflow-x-auto">
         <table class="min-w-full divide-y divide-slate-200 text-sm">
             <thead class="bg-slate-50">
@@ -22,9 +22,9 @@
                 @endif
             </tr>
             </thead>
-            <tbody class="divide-y divide-slate-100 bg-white">
+            <tbody class="divide-y divide-slate-200 bg-white">
             @forelse($projects as $project)
-                <tr class="hover:bg-slate-50/80">
+                <tr class="hover:bg-slate-50">
                     <td class="px-6 py-4 font-medium text-slate-800">{{ $project['name'] }}</td>
                     <td class="px-6 py-4 text-slate-600">{{ $project['client'] }}</td>
                     <td class="px-6 py-4"><x-status-pill :value="$project['status']" /></td>
@@ -33,7 +33,7 @@
                             <div class="w-28">
                                 <x-progress-bar :value="$project['progress']" />
                             </div>
-                            <span class="text-xs text-slate-600">{{ $project['progress'] }}%</span>
+                            <span class="text-xs font-medium text-slate-600">{{ $project['progress'] }}%</span>
                         </div>
                     </td>
                     <td class="px-6 py-4 text-slate-600">{{ \Carbon\Carbon::parse($project['deadline'])->format('M d, Y') }}</td>
@@ -59,4 +59,3 @@
         </table>
     </div>
 </div>
-

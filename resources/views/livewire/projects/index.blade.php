@@ -1,7 +1,7 @@
-<div class="space-y-6">
+<div class="space-y-8">
     <section class="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:flex-row md:items-center md:justify-between">
         <div>
-            <h1 class="text-2xl font-semibold tracking-tight text-slate-900">Projects</h1>
+            <h1 class="text-xl font-semibold text-slate-900">Projects</h1>
             <p class="mt-1 text-sm text-slate-500">Track project health, deadlines, and manager ownership.</p>
         </div>
         <x-app-button>
