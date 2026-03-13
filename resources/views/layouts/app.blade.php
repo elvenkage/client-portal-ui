@@ -64,7 +64,7 @@
             </button>
         </div>
 
-        <nav class="flex-1 space-y-1 overflow-y-auto px-3 py-4">
+        <nav class="flex-1 space-y-1 overflow-y-auto px-4 py-3">
             @foreach($navigation as $item)
                 @php
                     $active = $item['route'] !== '#' && request()->routeIs($item['route']);
@@ -95,7 +95,7 @@
             </button>
         </div>
 
-        <nav class="space-y-1 overflow-y-auto px-3 py-4">
+        <nav class="space-y-1 overflow-y-auto px-4 py-3">
             @foreach($navigation as $item)
                 @php
                     $active = $item['route'] !== '#' && request()->routeIs($item['route']);
@@ -182,7 +182,7 @@
             </div>
         </header>
 
-        <main class="mx-auto max-w-[1600px] px-6 py-6">
+        <main class="mx-auto max-w-7xl px-6 py-8">
             {{ $slot }}
         </main>
     </div>
